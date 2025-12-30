@@ -1,0 +1,5 @@
+group work number 4
+Hello world
+This line is fine
+\xff\xfe\xfa   ← invalid characters (can cause UnicodeDecodeError)
+Another normal line
